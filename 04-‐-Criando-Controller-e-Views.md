@@ -14,3 +14,11 @@
 ![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/77300ece-2e1e-4051-82e5-ef18e81bf133)
 
 ![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/368440a8-eba3-4214-b9e5-a0df0df2dae2)
+
+* mexendo na controller
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/f49b8469-8e66-48e7-ba23-fd78c2b4fb25)
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/cafea517-4af8-45f3-a28d-c06b7a0d1426)
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/8e037d47-58bf-44bc-9ce3-2c8f85e5dc8e)
