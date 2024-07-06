@@ -36,3 +36,26 @@
 
 ![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/c86afb14-e764-49cf-ab14-e235c4684e9d)
 
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/dc0f1a74-8765-4bd9-9f37-7442e30c7f2a)
+
+* o confirm ficou meio ruim e então eu vou alterar
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/4573d957-562a-483f-9824-4235e91f16e8)
+
+* tirar o async do nome do login 
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/53b4004b-ffbd-4154-a382-fa676f77d2f3)
+
+* agora vou na Controller fazer a lógica da página Register
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/d8cff3df-d2e9-4e29-a3ba-ef3701c67171)
+
+* estava com um erro bizarro que o AppUser no name era um int ai eu troquei para ser uma string
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/ade81247-57de-466d-9019-5fe6451b327e)
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/1560ea0d-4279-4e28-8bed-9b527edfad52)
+
+![image](https://github.com/GustavoArielRos/login-no-aspnet-core-mvc/assets/101509337/96d2f22c-d439-496f-a901-9853f71bf81d)
+
+
